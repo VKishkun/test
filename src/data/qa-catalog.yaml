@@ -1,0 +1,717 @@
+main:
+  groups:
+    - id: gis
+      title: "Географические информационные системы (ГИС)"
+      topics:
+        - id: gis_publicism
+          title: "Публицистика"
+          items:
+            - slug: webgis
+              title: "Веб-ГИС"
+              note: "(Компьютерра, 749, 2008)"
+            - slug: gishedgehogs
+            - slug: sirazhetdinov1
+              title: "Организационные и правовые аспекты создания и подготовки карт к открытому опубликованию в цифровой (в т.ч. в Интернет) и печатной форме. Часть 1"
+            - slug: sirazhetdinov2
+              title: "Организационные и правовые аспекты создания и подготовки карт к открытому опубликованию в цифровой (в т.ч. в Интернет) и печатной форме. Часть 2"
+            - slug: os-gis
+              note: "(ИБ ГИС-Ассоциации, 5(72), 2009)"
+            - slug: os-gis-geoprofile
+              title: "Открытые настольные ГИС: обзор текущей ситуации"
+              note: ". Расширенная и дополненная версия (Геопрофиль, март-апрель 2010)"
+            - slug: opendefinition
+              title: "Определение открытой информации v1.1"
+            - slug: open-rs-control
+              note: "(Газета.ру, 2011)"
+            - slug: geotrends510
+              note: "(Отчет специальной комиссии ООН)"
+            - slug: opengis-kazan2012
+            - slug: gislab_survey_2012
+              title: "Результаты опроса GIS-Lab 2012"
+        - id: gis_gen
+          title: "Общие вопросы"
+          items:
+            - slug: arcview-rus
+            - slug: fonts
+            - slug: av-workdir
+            - slug: copy-delete
+              title: "Удаление и копирование векторных и растровых тем из TOC и диска"
+            - slug: graticule
+            - slug: grids-qgis
+            - slug: anno-ag
+            - slug: rspatial
+            - slug: gmt
+            - slug: grass-intro
+            - slug: grass-intro-gui
+            - slug: gvsig
+            - slug: mapwindow
+              title: "Обзор MapWindow"
+            - slug: fdo
+            - slug: ogr2ogr-examples
+            - slug: gdal-examples
+            - slug: tomcat
+            - slug: gdaltools
+            - slug: grass-r
+            - slug: road-graph2
+            - slug: wxgis-intro
+            - slug: qgis-symbol-gate
+            - slug: geokettle
+            - slug: qgis-multiqml
+            - href: "/projects/benchmark/"
+              title: "Производительность аппаратного обеспечения в операциях с пространственными данными"
+              forumThread: 1958
+            - slug: qgis-symbols
+            - slug: saga-intro
+            - slug: gis-dataserver
+            - slug: sextante-qgis
+            - slug: scrapy
+            - slug: maxent
+            - slug: rsaga-intro
+            - slug: qgis-openland
+            - slug: saga-vector
+            - slug: nextgis-mobile
+              title: "Мобильное ГИС-приложение NextGIS Mobile"
+            - slug: mapinfo-custom-fill-patterns
+            - slug: gentle-intro-gis
+            - slug: grass-external-scripting
+            - slug: geomorphometric-parameters-theory
+            - slug: qgis-wms-wfs
+            - slug: gdal-win-cyrillic
+            - slug: mbtiles-spec
+            - slug: gplates-overview
+            - slug: metro4all-method
+              title: "Методика сбора данных для проекта \"Метро для всех\""
+            - slug: qgis-custom-plots-r
+              title: "Создание пользовательских графиков в QGIS при помощи R"
+            - slug: shortcut_manager
+              title: "ShortcutManager — панель инструментов для запуска внешних приложений в QGIS"
+            - slug: nextgis-logger
+            - slug: qgis-infographics-javascript
+            - slug: aerial_photo_DJI_Phantom_3
+            - slug: mapinfo-resources
+            - slug: isochrone-map-grass-qgis
+        - id: gis_install
+          title: "Установка, сборка, компиляция"
+          items:
+            - slug: dotnet
+            - slug: grass-install
+            - slug: qgis-install-linux
+            - slug: qgis-osgeo4w
+            - slug: et799_linux_install
+            - slug: osm2shp-ubuntu
+            - slug: mod14-compile
+              title: "Сборка MOD14_SPA в Windows"
+            - slug: taudem-linux-compile
+            - slug: tinyows-compile-vce
+            - slug: osgeo4w-packaging
+            - slug: build-env
+            - slug: gdal-compile
+            - slug: gdal19-vs2010
+            - slug: qgis-compile-vce
+            - slug: qgis-debug-win
+            - slug: postgis-vps-install
+        - id: gis_data
+          title: "Данные"
+          items:
+            - slug: data
+            - slug: openbase
+            - slug: srtm
+            - slug: etopo2
+              title: "Глобальная цифровая модель рельефа - ETopo2"
+            - slug: bailey
+            - slug: vmap0
+            - slug: vmap1
+            - slug: vmap0-about
+              title: "VMap0 - описание данных"
+            - slug: vmap0-code
+            - slug: gimms
+            - slug: topogrids
+            - slug: kmgrids
+            - slug: l7pathrowmap
+            - slug: landsat-mosaics
+            - slug: bluemarble
+            - slug: modis-tiles
+            - slug: aster-l1a-catalog
+            - slug: google-hires
+            - slug: world-soil-maps
+            - slug: osm-begin
+            - slug: osm-prepare
+            - slug: landsat-glovis-catalog
+            - slug: cadaster-results
+            - slug: okato
+            - slug: geonames
+            - slug: gns
+            - slug: vmap0-settl-rus
+            - slug: aster-gdem
+            - href: "/projects/osm_shp/"
+              title: "Данные OpenStreetMap в формате shape-файлов"
+              forumThread: 4135
+            - href: "/data/mp/"
+              title: "Данные OpenStreetMap для Garmin"
+              forumThread: 5172
+            - slug: gbif-intro
+            - slug: geosample
+            - slug: meteo-station-sources
+            - slug: rusbounds-rosreestr
+            - slug: rusbounds-rosreestr-faq
+              title: "Свободные данные по границам субъектов РФ: вопросы и ответы"
+            - slug: rusbounds-rosreestr-gen
+            - slug: osm-adm
+            - slug: osm-regcenter
+            - slug: geooo
+            - slug: tfws-toporama
+              title: "Файлы привязки для карт Toporama (территория Канады)"
+            - slug: osm-qgis-projects
+            - slug: terplan-sources
+            - slug: metatools
+            - slug: elect
+            - slug: webvybory2012
+            - slug: oopt
+            - slug: data-mos
+            - slug: data-mos-control
+            - slug: heritage
+            - slug: moscow-atd
+            - slug: cik-data
+            - slug: elect-okrug-msk
+            - slug: etopo1-overview
+            - slug: geology-geophysics-open-data-sources
+            - slug: osm-mapping-priority
+        - id: gis_code
+          title: "Программирование и интерфейс"
+          items:
+            - slug: addscript
+            - slug: butscript
+            - slug: point
+              title: "Получение координат точки и координат щелчка мыши в Arcview GIS"
+            - slug: perl
+            - slug: mb-python
+            - slug: hotlink-anytype
+            - slug: doxygen
+            - slug: qgis-standalone
+            - slug: sharpmap-opentab
+            - slug: qgis-dev-python
+            - slug: qgis-repo
+            - slug: qgis-install-plugin
+            - slug: qgis-repo-update
+            - slug: gdal-python
+            - slug: ogr-python
+            - slug: geoproc-python-ag
+            - slug: grass64-python
+            - slug: qgis-legend
+              title: "Список слоёв для приложений PyQGIS"
+            - slug: qgis-network-analysis-lib
+            - slug: grass-external-scripting
+            - slug: mapinfo-menus-panels
+            - slug: qgis-custom-plots-r
+              title: "Создание пользовательских графиков в QGIS при помощи R"
+        - id: gis_georef
+          title: "Пространственная привязка"
+          items:
+            - slug: imagewarp
+              title: "Географическая привязка растровых данных в ImageWarp (Arcview)"
+            - slug: geogrtran
+            - slug: tfw
+            - slug: tfw-example
+            - slug: topogeoref
+            - slug: topogrids
+            - slug: kmgrids
+            - slug: georef-ag
+            - slug: georef-gdal
+            - slug: shapewarp
+            - slug: shapewarp-av
+            - slug: georef-qgis
+            - slug: georef-qgis-rosreestr
+            - slug: tfw-multi
+            - slug: firereporter
+            - slug: qgis-geotag
+            - slug: rugeocoder
+            - slug: georef-saga
+            - slug: gis-karta-topomap-georect
+        - id: gis_cs
+          title: "Координаты и проекции"
+          items:
+            - slug: proj-sk-faq
+            - slug: dms2dd
+            - slug: addprjav
+            - slug: addprjag
+            - slug: gps
+            - slug: datum-transform-sets
+            - slug: datum-transform-methods
+            - slug: cep
+            - slug: gps-dnrgarmin
+            - slug: wgs84-sk42-wgs84-formula
+            - slug: wgs-pul-compare
+            - slug: projutility
+            - slug: gps-onlinenav
+            - slug: arcpad
+            - slug: diff-calc
+              title: "Сравнение расчетов длин и азимутов для разных способов вычисления"
+            - slug: newcs-ag
+            - slug: batch-cs-erdas
+            - slug: geocalc
+            - slug: sk-63
+            - slug: qgis-locate-point
+            - slug: photomod-geocalc
+              title: "Пересчёт координат точек из одной системы координат в другую в PHOTOMOD Geocalculator"
+            - slug: helmert2d
+            - slug: local-cs
+            - slug: mapinfo-worldmap-custom-meridian
+            - slug: dd2meters-mapinfo
+            - slug: sphere-geodesic-direct-problem
+            - slug: sphere-geodesic-invert-problem
+            - slug: sphere-geodesic-angular-resection
+            - slug: sphere-geodesic-linear-resection
+            - slug: geodesic-coords
+            - slug: triangular-mesh-sphere
+            - slug: local-cs-linear-object
+            - slug: mapinfo_to_wkt_proj4
+            - slug: cs2cs_implement
+            - slug: geodesy-online
+        - id: gis_dem
+          title: "Рельеф и 3D"
+          items:
+            - slug: srtm
+            - slug: 3dviz
+            - slug: 3danalyst
+            - slug: dembuilder
+            - slug: srtm-ai
+            - slug: srtm-sa
+            - slug: process-srtm
+            - slug: etopo2
+              title: "Глобальная цифровая модель рельефа - ETopo2"
+            - slug: 3dviz-ag
+              title: "Визуализация рельефа и создание 3D моделей в ArcMap9"
+            - slug: saga-st-helens
+            - slug: 3dcities
+            - slug: 3darea-grass
+            - slug: giskarta-3d
+            - slug: struct-tin-grass
+            - slug: adaptive-smooth-dem
+            - slug: gdal-hillshade-colormap
+            - slug: saga-srtm-preprocessing
+            - slug: arcscene-animated-symbols
+        - id: gis_geometry
+          title: "Геометрия"
+          items:
+            - slug: areacalc
+              title: "Как расчитать площадь полигона(ов) и добавить ее значение в атрибутивную таблицу"
+            - slug: shapecalc
+            - slug: shapecalc-ag
+            - slug: shapecalc-qgis
+              title: "Получение основных пространственных характеристик объектов в QGIS"
+            - slug: convert-units
+            - slug: mcp-locerror
+            - slug: smooth-locerror
+            - slug: biangulation
+              title: "Нахождение точки пересечения двух линий по углам и известным точкам (биангуляция)"
+            - slug: aveazimuth
+            - slug: angles-rhumb
+            - slug: great-circles
+            - slug: angles-sphere
+            - slug: diff-calc
+            - slug: argos-lc
+            - slug: affine-math
+            - slug: polynom
+            - slug: polynom-calc
+            - slug: polynom-calc-examples
+            - slug: rmse
+            - slug: random-polygons
+            - slug: pnt-grid-gen
+            - slug: poly-gen-area
+            - slug: find-nearest
+              title: "Нахождение расстояний до ближайших точек в Arcview GIS"
+            - slug: shape-arc
+            - slug: osmosis-bm
+            - slug: osm-poly
+            - slug: dpsimplify
+            - slug: point-displacement
+              title: "Смещение точек с одинаковыми координатами, Python/OGR"
+            - slug: polygon-area-sphere-ellipsoid
+              title: "Вычисление площади полигона на сфере и эллипсоиде"
+            - slug: reconstruct_line
+            - slug: minkowski-dimension-qgis
+        - id: gis_edit
+          title: "Редактирование"
+          items:
+            - slug: hotlink2reg
+              title: "Hotlink на область (уменьшение точности hotlink'а)"
+            - slug: hotlink-relative
+            - slug: hotlink-mi
+            - slug: substract-poly
+            - slug: agetools
+            - slug: remove-duplicates
+            - slug: shapemove
+            - slug: clipall
+              title: "Вырезание нескольких тем по теме шаблону (Clipper)"
+            - slug: lines2points
+            - slug: qgis-vector
+            - slug: merge-shapes
+            - slug: josm-start
+            - slug: geomixer-editing
+            - slug: saga-vector
+        - id: gis_attr
+          title: "Атрибутивные данные"
+          items:
+            - slug: remove-duplicates-attr
+            - slug: calculate
+            - slug: calculate-funclist
+              title: "Список функций доступных через Калькулятор значений (Calculate)"
+            - slug: qgis-attr
+            - slug: spatialjoin-ag
+            - slug: statist
+            - slug: levenshtein
+            - slug: dbf2csv
+            - slug: dbf-encode
+            - slug: photo2shape
+            - slug: fieldpyculator
+              title: "FieldPyculator — калькулятор полей с использованием выражений на Python для QGIS"
+            - slug: qgis-attr-based-clust
+        - id: gis_raster
+          title: "Растровые данные"
+          items:
+            - slug: trlegend
+              title: "Применение TRLegend для работы с растровыми топокартами"
+            - slug: lzw
+            - slug: unisys
+            - slug: clipgrid
+            - slug: correlation
+            - slug: extractclass
+            - slug: reproject
+            - slug: clipraster-freeform
+            - slug: importraster-ai
+              title: "Пакетный импорт растровых данных в GRID с помощью Arcinfo Workstation"
+            - slug: zonalstats
+            - slug: zonalstats-qgis
+            - slug: extract-values-grids
+            - slug: extract-values-rasters
+              title: "Получение значений растра по точечным профилям с помощью Python/GDAL"
+            - slug: extract-pixel-data
+            - slug: rgdal
+            - slug: gdal-vs-ag-vs-erdas
+            - slug: grass-gradient
+            - slug: error-matrix
+            - slug: remap-gdal
+            - slug: gpspda
+            - slug: rastercalc
+            - slug: raster-transparency
+            - slug: im-countpixels
+            - slug: qgis-ozi
+            - slug: asciigrid
+            - slug: qtiles
+            - slug: qgis-sextante-raster-unique-values-count
+            - slug: qgis-rasters-unification
+        - id: gis_export
+          title: "Экспорт/Импорт/Конвертация"
+          items:
+            - slug: export2raster
+            - slug: txt2points
+            - slug: txt2points-ag
+            - slug: txt2points2-qgis
+            - slug: txt2points-qgis
+              title: "Создание точечного слоя из текстовых данных в QGIS - описания границ росреестра"
+            - slug: dicing
+            - slug: hdfimport
+            - slug: hdfimport-sa
+            - slug: mapbook
+              title: "Экспорт макета карты с разрезкой на листы заданного масштаба/размера"
+            - slug: kml2shp
+            - slug: mif-postgis
+            - slug: hdf-dump
+            - slug: csv2shp
+            - slug: vmap1-import-mi
+            - slug: ogr2osm
+            - slug: yandex-shape
+            - slug: reporter
+        - id: gis_model
+          title: "Моделирование"
+          items:
+            - slug: openmodeller-intro
+            - slug: openmodeller-demo
+            - slug: openmodeller-request
+            - slug: openmodeller-cmd
+            - slug: grass-modeller
+            - slug: molusce-intro-ru
+        - id: gis_db
+          title: "Базы данных"
+          items:
+            - slug: sql
+            - slug: postgis-install
+            - slug: postgis-work
+            - slug: postgis-mapserver
+            - slug: postgis-compare
+            - slug: ag-access
+            - slug: postgis-row-level
+            - slug: postgis-wkt
+            - slug: pl-pgsql
+            - slug: qgis-mssql-linux
+              title: "Подключение к MS SQL Server из QGIS, запущенного в Linux"
+        - id: gis_webmap
+          title: "Интернет-картография"
+          items:
+            - slug: google-gen
+            - slug: google-web
+            - slug: google-web-test
+              title: "Размещение Google Maps на своей интернет странице-пример"
+            - slug: google-web-points
+            - slug: google-earth
+            - slug: qgis2google
+            - slug: terralook-ge
+            - slug: arcims
+            - slug: mapserver
+            - slug: mapserver-begin
+            - slug: mapserver-install
+            - slug: mapserver-wms
+            - slug: wms-clients
+            - slug: mapserver-expressions
+              title: "Выражения в Mapserver"
+            - slug: mapserver-query
+            - slug: wms-filter
+            - slug: ms-gm
+            - slug: ogc-intro
+            - slug: ows
+            - slug: wfs-begin
+            - slug: svg
+            - slug: open-in-google
+            - slug: openlayers-begin
+            - slug: ol-load
+            - slug: ol-search
+            - slug: geoserver-begin
+            - slug: geoserver-styler
+            - slug: geowebcache
+            - slug: osm-begin
+            - slug: mapnik
+            - slug: mapnik2geotools
+            - slug: geojazzy
+            - slug: suas-overview
+            - slug: mapserver-getfeatureinfo
+            - slug: cswclient
+            - slug: polymaps-begin
+              title: "Начало работы в Polymaps"
+            - slug: wmsgetfeatureinfo
+            - slug: openlayers-events
+            - slug: openlayers-modify-style
+            - slug: tilemill-begin
+            - slug: utfgrid
+            - slug: mapnik-datasources
+            - slug: geomixer-editing
+            - slug: geomixer
+            - slug: tile-matrix
+            - slug: dynamic-tms
+            - slug: mapfeatureserver
+            - slug: http-publish-vector
+            - slug: tilecache-embedded
+            - slug: zoomable-image-leaflet
+            - slug: geomixer-multitemporal-layers
+            - slug: qgis-wms-wfs
+            - slug: graphhopper-deployment
+            - slug: wms-server-grass-pyramid
+              title: "Создание WMS-сервера на базе GRASS GIS и Pyramid"
+            - slug: geomixer-vector-editing
+            - slug: mod_tile
+              title: "Создание тайлового сервера на основе данных OpenStreetMap и mod_tile"
+            - slug: quickmapservices
+        - id: gis_thematic
+          title: "Тематика"
+          items:
+            - slug: vbu
+            - slug: ecocaspian
+            - href: "/projects/garshnep/"
+              title: "Выделение гнездовых местообитаний гаршнепа в большеземельской тундре по материалам космической съемки высокого разрешения"
+              forumThread: 315
+            - href: "/projects/iba-ws-rus/"
+              title: "Серия карт «Ключевые орнитологические территории (КОТР) Западной Сибири, имеющих международное значение для сохранения птиц»"
+              forumThread: 1074
+            - href: "/projects/piskulka/"
+              title: "Интернет-картографирование для визуализации данных спутниковой телеметрии пискульки (Anser erythropus)"
+              forumThread: 1220
+            - href: "/projects/salmon-viz/"
+              title: "Визуализация данных уловов на базе табличных данных и регулярной полигональной сети"
+              forumThread: 1330
+            - href: "/projects/venus/"
+              title: "Создание гипсометрической карты полушарий Венеры по данным космического аппарата Magellan (NASA)"
+              forumThread: 2042
+            - slug: oopt-gis-problems
+            - slug: openpolice
+            - slug: uikgeo-area
+    - id: rs
+      title: "Данные дистанционного зондирования (ДДЗ) и их обработка"
+      topics:
+        - id: rs_descript
+          title: "Описание данных"
+          items:
+            - slug: ss
+              title: "Спутники-сенсоры: параметры съемки различными камерами ДЗЗ и характеристики спутников-носителей"
+            - slug: getastprod
+            - slug: aster_rename
+            - slug: modislandprod
+            - slug: gimms
+            - slug: aster-gdem
+            - slug: mod14a1
+            - slug: mcd45
+            - slug: corona
+              title: "Данные Corona - описание и получение"
+            - slug: npp-suomi
+            - slug: modisqa
+            - slug: S1TBX_SAR_Basics_Tutorial__RUS
+              title: "Sentinel-1 Toolbox. Основы SAR. Учебник (перевод \"S1TBX SAR Basics Tutorial\")"
+            - slug: python-orbital-tracks
+        - id: rs_cat
+          title: "Каталоги и разграфки"
+          items:
+            - slug: imagecat
+            - slug: l7pathrowmap
+            - slug: modis-tiles
+            - slug: google-hires
+            - slug: cbers-catalog
+            - slug: glovis-cat-create
+            - slug: aster-l1a-catalog
+            - slug: google-date
+            - slug: laadsweb
+            - slug: landsat-glovis-catalog
+            - slug: wist
+            - slug: orbview3
+              title: "Каталог свободно доступных данных Orbview-3"
+            - slug: declass-catalog
+            - slug: earthexplorer-work
+        - id: rs_get
+          title: "Получение"
+          items:
+            - slug: getaster
+              title: "Получение космической съемки Terra/ASTER"
+            - href: "/projects/aster/about/"
+              title: "Новый источник доступных данных ASTER"
+              forumThread: 8015
+            - slug: terralook
+            - slug: spaceload
+            - slug: edcgate
+            - slug: createquery
+            - slug: landsat-mosaics
+            - slug: landsat-glovis
+            - href: "/projects/aster/about/"
+              title: "Новый источник доступных данных ASTER"
+              forumThread: 8015
+            - slug: express-kosmosnimki-qgis
+            - slug: climate-wikience
+            - slug: earthexplorer-work
+        - id: rs_import
+          title: "Импорт"
+          items:
+            - href: "/programs/imgimporter/index-rus.html"
+              title: "ImgImporter: Импорт данных Ast07 (ASTER)"
+              forumThread: 218
+            - slug: srtm-ai
+            - slug: srtm-sa
+            - slug: modisimport
+            - slug: modisimport-tool
+            - slug: amsre-import
+            - slug: terralook-ge
+            - slug: modis-l1-import
+            - slug: modis-l1-import-tool
+            - slug: hdf-dump
+            - slug: mod14a1-import
+        - id: rs_georef
+          title: "Привязка и геометрическая коррекция"
+          items:
+            - slug: geogrtran
+            - slug: gt
+            - slug: getrsf
+            - slug: tfw
+              title: "Формат файла привязки Arcview (world-файл)"
+            - slug: reproject
+              title: "Перепроецирование растровых данных в ERDAS IMAGINE"
+            - slug: open-in-google
+            - slug: rmse
+            - slug: georef-gdal
+            - slug: gdal-sphere
+            - slug: batch-cs-erdas
+            - slug: orbview3-ortho-gdal
+            - slug: ortho-rpc
+            - slug: ortho-wxgis
+            - slug: pan-sharpening-erdas
+            - slug: qgis-pansharp-otb
+            - slug: pansharp-r
+            - slug: opendronemap-intro
+        - id: rs_radiometry
+          title: "Радиометрическая и атмосферная коррекция, статистика изображения"
+          items:
+            - slug: aster_radiocorr
+            - slug: dn2radiance
+            - slug: dn2temperature
+            - slug: dn2temperature-sa
+            - slug: atcor
+            - slug: earthsundist
+              title: "Определение расстояния от Земли до Солнца в момент съемки"
+            - slug: gain
+              title: "Режимы съемки - Gains"
+            - slug: hist-zeroes
+            - slug: regress-r
+            - slug: grass7-landsat8-processing
+            - slug: atcorr-dos
+            - slug: landsat-data-correction
+        - id: rs_interpret
+          title: "Тематика и дешифрирование"
+          items:
+            - slug: ndvi
+            - slug: thermal
+            - slug: landsat-bandcomb
+            - slug: vi
+            - slug: vi-soilline
+            - slug: genclass-erdas
+            - slug: imagesvm
+            - slug: spectrum-lib
+              title: "Спектральные библиотеки - источники данных по спектрам"
+            - slug: spectrum-lib-import
+            - slug: classify-trees-r
+            - slug: grass-neuro-r
+            - slug: grass-shadows-r
+            - slug: dtclassifier
+            - slug: qgis-acca
+            - slug: acca
+            - slug: grass-ismap
+            - slug: windfalls-perm
+            - slug: landsat-mss-forests
+            - slug: grass7-landsat8-processing
+            - slug: multispec-sat
+            - slug: landsat_qgis_scp
+            - slug: gdal_spectral_characteristics
+        - id: rs_fires
+          title: "Пожары"
+          items:
+            - slug: firms
+            - slug: burnedarea-opencv
+            - slug: mod14-data
+            - slug: fires-iki
+            - slug: mod14-process
+            - slug: mod14a1
+            - slug: mcd45
+            - slug: fires-greenpeace
+            - slug: fires-tigis
+            - slug: fires-perm
+            - slug: fires-cz
+            - slug: mod14sync
+            - slug: fires-wfa
+        - id: rs_composites
+          title: "Создание композитов"
+          items:
+            - slug: colorbalance
+            - slug: mosaic
+            - slug: layerstack
+            - slug: layerstack-envi
+            - slug: layerstack-imcviewer
+            - slug: layerstack-tool
+            - slug: stereo-erdas
+            - slug: qgis-landsat-merge
+            - slug: landsat-tiles
+        - id: rs_code
+          title: "Программирование"
+          items:
+            - slug: envi-plugin
+            - slug: easi1
+              title: "Основы макроязыка EASI (PCI Geomatica). Часть 1. Управление данными"
+            - slug: easi2
+              title: "Основы макроязыка EASI (PCI Geomatica). Часть 2. Анализ данных"
+            - slug: easi3
+              title: "Основы макроязыка EASI (PCI Geomatica). Часть 3. Географическая привязка и проекции"
+            - slug: easi4
+              title: "Основы макроязыка EASI (PCI Geomatica). Часть 4. Примеры автоматизации процессов"
+            - slug: batch-erdas

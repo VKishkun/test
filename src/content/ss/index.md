@@ -1,0 +1,302 @@
+---
+title: 'Технические характеристики инструментов ДЗЗ и их носителей'
+ann: 'Основные носители и камеры ДЗЗ'
+created: 2002-07-04
+authors:
+  - name: 'Максим Дубинин'
+    url: 'https://gis-lab.info/forum/memberlist.php?mode=viewprofile&u=2'
+forumThread: 6469
+---
+
+В базе представлены краткие технические характеристики инструментов, располагающихся на КА ДЗЗ, и о самих космических аппаратах. В ней представлена информация **только** по инструментам имеющим, отношение к дистанционному зондированию Земли в разных диапазонах (видимом, инфракрасном, радиодиапазоне). В информации по конкретному инструменту можно также узнать где можно получить (заказать\\купить\\скачать) данный тип данных ДЗЗ.
+
+База не претендует на предоставление исчерпывающей информации, так, например, не достаточно внимания уделено пока режимам съемки, но со временем, надеемся, дополнительная информация будет появляться.
+
+**Внимание! Мы ищем редактора данного раздела. Наличие специальных знаний не обязательно, все что нужно - желание участвовать, усидчивость и интерес к данной области знаний. Обращаем внимание, что этот проект, как и всё на ГИС-ЛАБ, некоммерческий.**
+
+База обновляется, любые замеченные ошибки или добавления будут с благодарностью приняты и внесены. [Пишите!!!](mailto:sim@gis-lab.info)
+
+Названия без ссылок обозначают спутники и приборы, для которых в архиве нет отдельной страницы.
+
+- [ADEOS-1](/projects/ss/sat/adeos-1/)
+  - [AVNIR](/projects/ss/sensor/avnir/)
+- [ADEOS-2](/projects/ss/sat/adeos-2/)
+  - [AMSR](/projects/ss/sensor/amsr/)
+  - [GLI](/projects/ss/sensor/gli/)
+- [ALOS](/projects/ss/sat/alos/)
+  - [AVNIR-2](/projects/ss/sensor/avnir-2/)
+  - [PALSAR](/projects/ss/sensor/palsar/)
+  - [PRISM](/projects/ss/sensor/prism/)
+- [ALSAT-1](/projects/ss/sat/alsat-1/)
+  - [MSDMC](/projects/ss/sensor/msdmc/)
+- [ALSAT-2](/projects/ss/sat/alsat-2/)
+  - [ALSAT-2](/projects/ss/sensor/alsat-2/)
+- [ARIES](/projects/ss/sat/aries/)
+  - [ARIES](/projects/ss/sensor/aries/)
+- [Aqua](/projects/ss/sat/aqua/)
+  - [AMSR-E](/projects/ss/sensor/amsre/)
+  - [MODIS](/projects/ss/sensor/modis/)
+- [BADR-2](/projects/ss/sat/badr-2/)
+- [BilSat](/projects/ss/sat/bilsat/)
+  - [BilSat](/projects/ss/sensor/bilsat_sens/)
+- [BIRD](/projects/ss/sat/bird/)
+  - [MWIR](/projects/ss/sensor/mwir/)
+  - [TIR](/projects/ss/sensor/tir/)
+  - [WAOSS-B](/projects/ss/sensor/waoss-b/)
+- [CBERS-1](/projects/ss/sat/cbers-1/)
+  - [CCD](/projects/ss/sensor/ccd/)
+  - [WFI](/projects/ss/sensor/wfi/)
+  - [IRMSS](/projects/ss/sensor/irmss/)
+- [CBERS-2](/projects/ss/sat/cbers-2/)
+  - [CCD](/projects/ss/sensor/ccd/)
+  - [WFI](/projects/ss/sensor/wfi/)
+  - [IRMSS](/projects/ss/sensor/irmss/)
+- [Cosmo-Sky-Med](/projects/ss/sat/cosmo-sky-med/)
+- [DLR-Tubsat](/projects/ss/sat/dlr-tubsat/)
+  - [DLR-Tubsat](/projects/ss/sensor/dlr-tubsat/)
+- [Early Bird-1](/projects/ss/sat/early-bird-1/)
+  - [EathWatch Imager](/projects/ss/sensor/earthwatch-imager/)
+- [Endeavour](/projects/ss/sat/endeavour/)
+- [Envisat](/projects/ss/sat/envisat/)
+  - [GOMOS](/projects/ss/sensor/gomos/)
+  - SCIAMACHY
+  - MIPAS
+  - [MERIS](/projects/ss/sensor/meris/)
+  - [ASAR](/projects/ss/sensor/asar/)
+  - [AATSR](/projects/ss/sensor/aatsr/)
+- [EO-1](/projects/ss/sat/eo-1/)
+  - [ALI](/projects/ss/sensor/ali/)
+  - [Hyperion](/projects/ss/sensor/hyperion/)
+- [EROS A-1](/projects/ss/sat/eros-a-1/)
+- [EROS A-2](/projects/ss/sat/eros-a-2/)
+- [EROS B](/projects/ss/sat/eros-b/)
+  - [EROS B](/projects/ss/sensor/eros-b/)
+- [ERS-1](/projects/ss/sat/ers-1/)
+  - [ERS-1](/projects/ss/sensor/ers-1/)
+- [ERS-2](/projects/ss/sat/ers-2/)
+  - [ERS-2](/projects/ss/sensor/ers-1/)
+- [FASat-B](/projects/ss/sat/fasat-b/)
+- [FORMOSAT-1](/projects/ss/sat/rocsat-1/)
+  - [OCI](/projects/ss/sensor/oci/)
+- [FORMOSAT-2](/projects/ss/sat/rocsat-2/)
+  - [PAN](/projects/ss/sensor/formosat-2-pan/)
+  - [MS](/projects/ss/sensor/formosat-2-ms/)
+- [Geros-1](/projects/ss/sat/geros-1/)
+- [GeoEye-1](/projects/ss/sat/geoeye-1/)
+  - [GeoEye-1](/projects/ss/sensor/geoeye-1/)
+- [Ikonos-1](/projects/ss/sat/ikonos-1/)
+- [Ikonos-2](/projects/ss/sat/ikonos-2/)
+  - [OSA](/projects/ss/sensor/osa/)
+- [IRS-1A](/projects/ss/sat/irs-1a/)
+  - [LISS-1](/projects/ss/sensor/liss-1/)
+  - [LISS-2](/projects/ss/sensor/liss-2/)
+- [IRS-1B](/projects/ss/sat/irs-1b/)
+  - [LISS-1](/projects/ss/sensor/liss-1/)
+  - [LISS-2](/projects/ss/sensor/liss-2/)
+- [IRS-1C](/projects/ss/sat/irs-1c/)
+  - [LISS-3](/projects/ss/sensor/liss-3-1c1d/)
+  - [PAN](/projects/ss/sensor/pan/)
+  - [WIFS](/projects/ss/sensor/wifs/)
+- [IRS-1D](/projects/ss/sat/irs-1d/)
+  - [LISS-3](/projects/ss/sensor/liss-3-1c1d/)
+  - [PAN](/projects/ss/sensor/pan/)
+  - [WIFS](/projects/ss/sensor/wifs/)
+- [IRS-2A](/projects/ss/sat/irs-2a/) (Cartosat-2)
+- [IRS-2B](/projects/ss/sat/irs-2b/) (Oceansat-2)
+- [IRS-2C](/projects/ss/sat/irs-2c/) (Resourcesat-2)
+- [IRS-P3](/projects/ss/sat/irs-p3/)
+  - [WiFS](/projects/ss/sensor/wifs/)
+- [IRS-P4](/projects/ss/sat/irs-p4/) (Oceansat-1)
+  - OCM
+- [IRS-P5](/projects/ss/sat/irs-p5/) (Cartosat-1)
+  - [PAN](/projects/ss/sensor/pan-p5/)
+- [IRS-P6](/projects/ss/sat/irs-p6/) (Resourcesat-1)
+  - [LISS-III](/projects/ss/sensor/liss-3-p6/)
+  - [LISS-IV](/projects/ss/sensor/liss-4/)
+  - [AWIFS](/projects/ss/sensor/awifs/)
+- [JERS-1](/projects/ss/sat/jers-1/)
+- [KH-1 (CORONA)](/projects/ss/sat/kh-1/)
+  - [C](/projects/ss/sensor/c/)
+- [KH-2 (CORONA)](/projects/ss/sat/kh-2/)
+  - [C'](/projects/ss/sensor/cc/)
+- [KH-3 (CORONA)](/projects/ss/sat/kh-3/)
+  - [C'''](/projects/ss/sensor/ccc/)
+- [KH-4 (CORONA)](/projects/ss/sat/kh-4/)
+  - [MURAL](/projects/ss/sensor/mural/)
+- [KH-4a (CORONA)](/projects/ss/sat/kh-4a/)
+  - [J-1](/projects/ss/sensor/j-1/)
+- [KH-4b (CORONA)](/projects/ss/sat/kh-4b/)
+  - [J-3](/projects/ss/sensor/j-3/)
+- [KH-5 (ARGON)](/projects/ss/sat/kh-5-argon/)
+  - [ARGON](/projects/ss/sensor/argon/)
+- [KH-6 (LANYARD)](/projects/ss/sat/kh-6-lanyard/)
+  - [LANYARD](/projects/ss/sensor/lanyard/)
+- [Kitsat-1](/projects/ss/sat/kitsat-1/)
+- [Kitsat-2](/projects/ss/sat/kitsat-2/)
+- [Kitsat-3](/projects/ss/sat/kitsat-3/)
+- [Kitsat-4](/projects/ss/sat/kitsat-4/)
+  - [MEIS](/projects/ss/sensor/meis/)
+- [Kometa](/projects/ss/sat/kometa/)
+- [Kompsat-1](/projects/ss/sat/kompsat-1/)
+  - [EOC](/projects/ss/sensor/eoc/)
+- [Kompsat-2](/projects/ss/sat/kompsat-2/)
+- [Landsat-1](/projects/ss/sat/landsat-1/)
+  - [MSS](/projects/ss/sensor/mss/)
+- [Landsat-2](/projects/ss/sat/landsat-2/)
+  - [MSS](/projects/ss/sensor/mss/)
+- [Landsat-3](/projects/ss/sat/landsat-3/)
+  - [MSS](/projects/ss/sensor/mss/)
+- [Landsat-4](/projects/ss/sat/landsat-4/)
+  - [MSS](/projects/ss/sensor/mss/)
+  - [TM](/projects/ss/sensor/tm/)
+- [Landsat-5](/projects/ss/sat/landsat-5/)
+  - [MSS](/projects/ss/sensor/mss/)
+  - [TM](/projects/ss/sensor/tm/)
+- Landsat-6
+- [Landsat-7](/projects/ss/sat/landsat-7/)
+  - [ETM+](/projects/ss/sensor/etmplus/)
+- Lewis
+  - [Hyperion](/projects/ss/sensor/hyperion/)
+- <a href="/projects/ss/sensor/rdsa/"></a>[MetOp-A](/projects/ss/sat/metop-a/)
+  - [AVHRR/3](/projects/ss/sensor/avhrr3/)
+- [MightySat-2.1](/projects/ss/sat/mightysat-2.1/)
+  - [FTHSI](/projects/ss/sensor/fthsi/)
+- [MTI](/projects/ss/sat/mti/)
+- [NEMO](/projects/ss/sat/nemo/)
+  - [COIS](/projects/ss/sensor/cois/)
+  - [PIC](/projects/ss/sensor/pic/)
+- [NOAA-6](/projects/ss/sat/noaa-6/),[8](/projects/ss/sat/noaa-8/),[10](/projects/ss/sat/noaa-10/)
+  - [AVHRR/1](/projects/ss/sensor/avhrr/)
+- [NOAA-7](/projects/ss/sat/noaa-7/),[9](/projects/ss/sat/noaa-9/),[11](/projects/ss/sat/noaa-11/),[12](/projects/ss/sat/noaa-12/),[14](/projects/ss/sat/noaa-14/)
+  - [AVHRR/2](/projects/ss/sensor/avhrr2/)
+- [NOAA-15](/projects/ss/sat/noaa-15/),[16](/projects/ss/sat/noaa-16/),[17](/projects/ss/sat/noaa-17/),[18](/projects/ss/sat/noaa-18/)
+  - [AVHRR/3](/projects/ss/sensor/avhrr3/)
+- <a href="/projects/ss/sat/monitor-e/"></a>[NOAA-19](/projects/ss/sat/noaa-19/)
+  - <a href="/projects/ss/sensor/psa/"></a>[AVHRR/3](/projects/ss/sensor/avhrr3/)
+- [Nigeriasat-1](/projects/ss/sat/nigersat/)
+- ![новое](/images/new.gif)Nigeriasat-2
+  - VHRI
+  - MRI
+- ![новое](/images/new.gif)Nigeriasat-X
+  - DMC+
+- [Ofeq 5](/projects/ss/sat/ofeq-5/)
+- [OrbView-3](/projects/ss/sat/orbview-3/)
+  - [Orbview-3](/projects/ss/sensor/orbview-3/)
+- [OrbView-4](/projects/ss/sat/orbview-4/)
+- [![новое](/images/new.gif)Pleiades](/projects/ss/sat/pleiades/)
+  - HR instrument
+- [Quick Bird-1](/projects/ss/sat/quickbird-1/)
+- [Quick Bird-2](/projects/ss/sat/quickbird-2/)
+  - [BHRC-60](/projects/ss/sensor/bhrc-60/)
+- [QuikSat](/projects/ss/sat/quiksat/)
+- [PROBA](/projects/ss/sat/proba/)
+  - [CHRIS](/projects/ss/sensor/chris/)
+- [RADARSAT-1](/projects/ss/sat/radarsat-1/)
+- [RADARSAT-2](/projects/ss/sat/radarsat-2/)
+- <a href="/projects/ss/sat/monitor-e/"></a>[RapidEye](/projects/ss/sat/rapideye/)
+  - <a href="/projects/ss/sat/monitor-e/"></a>[JSS 56](/projects/ss/sensor/jss56/)
+- [Resource-21](/projects/ss/sat/resource-21/)
+- [ROCSat-1](/projects/ss/sat/rocsat-1/)
+- [SAC-A](/projects/ss/sat/sac-a/)
+- [SAC-C](/projects/ss/sat/sac-c/)
+- [SAR-Lupe](/projects/ss/sat/sar-lupe/)
+  - [SAR-Lupe](/projects/ss/sensor/sar-lupe/)
+- [SeaStar](/projects/ss/sat/seastar/)
+- Space Shuttle
+  - [MC](/projects/ss/sensor/mc/)
+  - [LFC](/projects/ss/sensor/lfc/)
+  - [SIR-B](/projects/ss/sensor/sir-b/)
+- [SPOT-1](/projects/ss/sat/spot-1/)
+  - [HRV](/projects/ss/sensor/hrv/)
+- [SPOT-2](/projects/ss/sat/spot-2/)
+  - [HRV](/projects/ss/sensor/hrv/)
+- [SPOT-3](/projects/ss/sat/spot-3/)
+  - [HRV](/projects/ss/sensor/hrv/)
+- [SPOT-4](/projects/ss/sat/spot-4/)
+  - [HRVIR](/projects/ss/sensor/hrvir/)
+  - [Vegetation 1](/projects/ss/sensor/vegetation-1/)
+- [SPOT-5](/projects/ss/sat/spot-5/)
+  - [HRG](/projects/ss/sensor/hrg/)
+  - [HRS](/projects/ss/sensor/hrs/)
+  - [Vegetation 2](/projects/ss/sensor/vegetation-2/)
+- [SSR](/projects/ss/sat/ssr/)
+- [TechSat-1B](/projects/ss/sat/techsat-1b/)
+- [TechSat-21](/projects/ss/sat/tech-sat-21/)
+- [Terra](/projects/ss/sat/terra/)
+  - [ASTER](/projects/ss/sensor/aster/)
+  - [MODIS](/projects/ss/sensor/modis/)
+  - [CERES](/projects/ss/sensor/ceres/)
+  - [MOPITT](/projects/ss/sensor/mopitt/)
+  - [MISR](/projects/ss/sensor/misr/)
+- [TerraSar](/projects/ss/sat/terrasar/)
+- <a href="/projects/ss/sat/monitor-e/"></a>[TIROS-N](/projects/ss/sat/tiros-n/)
+  - <a href="/projects/ss/sat/monitor-e/"></a>[AVHRR/1](/projects/ss/sensor/avhrr/)
+- [TMSat](/projects/ss/sat/tmsat/)
+- [Topsat](/projects/ss/sat/topsat/)
+- [Tsinghua-2(China-DMC)](/projects/ss/sat/tsinghua-2/)
+  - [MSDMC](/projects/ss/sensor/msdmc/)
+  - [PDMC](/projects/ss/sensor/dmc_sens_p/)
+- [Tubitak](/projects/ss/sat/tubitak/)
+- [UOSAT-12](/projects/ss/sat/uosat-12/)
+- [WorldView-1](/projects/ss/sat/worldview-1/)
+  - [WorldView-60](/projects/ss/sensor/worldview-60/)
+- [WorldView-2](/projects/ss/sat/worldview-2/)
+  - [WorldView-110](/projects/ss/sensor/worldview-110/)
+- [XSTAR-A](/projects/ss/sat/xstar-a/)
+- [XSTAR-B](/projects/ss/sat/xstar-b/)
+
+**Российские, украинские и беларусские спутники ДЗЗ**
+
+- [Аркон](/projects/ss/sat/arcon/)
+- ![новое](/images/new.gif)Аркон-2М
+  - БРЛК
+- [![новое](/images/new.gif)Белка-2](/projects/ss/sat/belka-2/)
+  - ПСС
+  - МСС
+- [![новое](/images/new.gif)Канопус-В](/projects/ss/sat/canopus-b/)
+  - ПСС
+  - МСС
+- ![новое](/images/new.gif)Космос-СХ
+  - ОЭА
+  ![новое](/images/new.gif)Метеор-М
+  - МСУ-МР
+  - КМСС
+  - МТВЗА
+  - БРЛК
+- [Монитор-Э](/projects/ss/sat/monitor-e/)
+  - [ПСА](/projects/ss/sensor/psa/)
+  - [РДСА](/projects/ss/sensor/rdsa/)
+- [![новое](/images/new.gif)Монитор-Р](/projects/ss/sat/monitor-r/)
+  - БРК
+- [Метеор-3М](/projects/ss/sat/meteor-3m/)
+  - [МСУ-С](/projects/ss/sensor/msu-c/)
+- [Океан-О](/projects/ss/sat/okean-o/)
+  - [МСУ-СК](/projects/ss/sensor/msu-sk/)
+- [![новое](/images/new.gif)Природа](/projects/ss/sat/priroda/)
+  - ОЭК
+- [Ресурс-ДК](/projects/ss/sat/resurs-dk/)
+  - [ESI](/projects/ss/sensor/esi/)
+- [Ресурс-Ф1](/projects/ss/sat/resurs-f1/)
+- [Ресурс-Ф1М-1](/projects/ss/sat/resurs-f1m-1/)
+- [Ресурс-Ф1М-2](/projects/ss/sat/resurs-f1m-2/)
+- [Ресурс-Ф2](/projects/ss/sat/resurs-f2/)
+- [Ресурс-Ф3](/projects/ss/sat/resurs-f3/)
+- [Ресурс-О1-1](/projects/ss/sat/resurs-o1-2/)
+- [Ресурс-О1-2](/projects/ss/sat/resurs-o1-2/)
+- [Ресурс-О1-3](/projects/ss/sat/resurs-o1-3/)
+- [Ресурс-О1-4](/projects/ss/sat/resurs-o1-4/)
+- [![новое](/images/new.gif)Ресурс-П](/projects/ss/sat/resurs-p/)
+  - ОЭА
+  - ГСА
+  - КШМСА
+- [Ресурс-Ф1М-2](/projects/ss/sat/resurs-f1m-2/)
+- [Сiч-1М](/projects/ss/sat/sich-1m/)
+  - [РМ 0.8](/projects/ss/sensor/sich-1m/)
+- ![новое](/images/new.gif)Сiч-2
+  - ОЭС
+- ![новое](/images/new.gif)Сiч-3-О
+  - ОЭТ
+- ![новое](/images/new.gif)Сiч-3-Р
+  - РВР
+- ![новое](/images/new.gif)Электро-Л
+  - МСУ-ГС

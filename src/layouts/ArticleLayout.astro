@@ -1,0 +1,125 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import Breadcrumbs from "@/components/Breadcrumbs.astro";
+import ForumLink from "@/components/ForumLink.astro";
+import { sections } from "@/config";
+
+interface Author {
+  name: string;
+  url?: string;
+}
+interface Related {
+  title: string;
+  href: string;
+}
+interface Props {
+  title: string;
+  browserTitle?: string;
+  duplicateOf?: string;
+  ann?: string;
+  created?: Date;
+  authors?: Author[];
+  forumThread?: number;
+  related?: Related[];
+  crumbs?: { title: string; href?: string }[];
+}
+
+const {
+  title,
+  browserTitle,
+  duplicateOf,
+  ann,
+  created,
+  authors = [],
+  forumThread,
+  related = [],
+  crumbs = [
+    { title: "Главная", href: "/" },
+    { title: sections.qa.title, href: sections.qa.href },
+  ],
+} = Astro.props;
+
+// У одноимённых спутников и приборов разные карточки.
+const path = Astro.url.pathname;
+const pageTitle =
+  browserTitle ??
+  (path.startsWith("/projects/ss/sat/")
+    ? `Спутник ${title}`
+    : path.startsWith("/projects/ss/sensor/")
+      ? `Прибор ${title}`
+      : title);
+const summary = ann?.trim().replace(/\s+/g, " ");
+// В архиве несколько серий статей с общей аннотацией.
+const description =
+  summary && summary.length > 30 && summary !== pageTitle
+    ? summary.startsWith(pageTitle)
+      ? summary
+      : `${pageTitle}${/[.!?…]$/.test(pageTitle) ? "" : "."} ${summary}`
+    : path.startsWith("/projects/ss/")
+      ? `${pageTitle} — технические характеристики в справочнике GIS-Lab.`
+      : `${pageTitle} — материалы GIS-Lab.`;
+
+const createdText = created
+  ? created.toLocaleDateString("ru-RU", {
+      timeZone: "UTC",
+      day: "2-digit",
+      month: "2-digit",
+      year: "numeric",
+    })
+  : null;
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={description}
+  searchable={!duplicateOf}
+  canonicalPath={duplicateOf}
+>
+  <Breadcrumbs items={crumbs} />
+  <h1 data-pagefind-meta="title">{title}</h1>
+  {ann && <p class="ann">{ann}</p>}
+  {forumThread && <ForumLink thread={forumThread} top />}
+
+  <slot />
+
+  {forumThread && <ForumLink thread={forumThread} />}
+
+  {related.length > 0 && (
+    <div class="links">
+      <h2>Ссылки по теме</h2>
+      <ul>
+        {related.map((r) => (
+          <li>
+            <a href={r.href}>{r.title}</a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  )}
+
+  {(createdText || authors.length > 0) && (
+    <p class="status">
+      <span>
+        {createdText && <>Дата создания: {createdText}</>}
+        {createdText && authors.length > 0 && <br />}
+        {authors.length > 0 && (
+          <>
+            Автор(ы):{" "}
+            {authors.map((a, i) => (
+              <>
+                {i > 0 && ", "}
+                {a.url ? (
+                  <a href={a.url} target="_blank">
+                    {a.name}
+                  </a>
+                ) : (
+                  a.name
+                )}
+              </>
+            ))}
+          </>
+        )}
+      </span>
+    </p>
+  )}
+</BaseLayout>

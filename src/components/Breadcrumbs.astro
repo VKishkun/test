@@ -1,0 +1,19 @@
+---
+interface Item {
+  title: string;
+  href?: string;
+}
+interface Props {
+  items: Item[];
+}
+
+const { items } = Astro.props;
+---
+
+<ul class="path" data-pagefind-ignore>
+  {items.map((item, i) => (
+    <li class={i === 0 ? "first" : undefined}>
+      {item.href ? <a href={item.href}>{item.title}</a> : item.title}
+    </li>
+  ))}
+</ul>

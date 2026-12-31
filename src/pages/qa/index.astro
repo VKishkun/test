@@ -1,0 +1,168 @@
+---
+import { getCollection, getEntry } from "astro:content";
+import type { CollectionEntry } from "astro:content";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import Breadcrumbs from "@/components/Breadcrumbs.astro";
+import { sections } from "@/config";
+
+type Item =
+  CollectionEntry<"qaCatalog">["data"]["groups"][number]["topics"][number]["items"][number];
+
+const catalog = await getEntry("qaCatalog", "main");
+if (!catalog) throw new Error("Не найден каталог статей qa-catalog.yaml");
+
+const articles = new Map((await getCollection("qa")).map((a) => [a.id, a]));
+
+function resolve(item: Item) {
+  if ("slug" in item) {
+    const article = articles.get(item.slug.id);
+    if (!article) {
+      throw new Error(
+        `В каталоге указана статья «${item.slug.id}», но её нет в коллекции qa`,
+      );
+    }
+    return {
+      title: item.title ?? article.data.title,
+      href: article.data.duplicateOf ?? `/qa/${article.id}/`,
+      forumThread: article.data.forumThread,
+      note: item.note,
+    };
+  }
+  return {
+    title: item.title,
+    href: item.href,
+    forumThread: item.forumThread,
+    note: item.note,
+  };
+}
+
+const groups = catalog.data.groups.map((group) => ({
+  ...group,
+  topics: group.topics.map((topic) => ({
+    ...topic,
+    items: topic.items.map(resolve),
+  })),
+}));
+---
+
+<BaseLayout
+  title={sections.qa.title}
+  description="Каталог статей GIS-Lab по геоинформационным системам, пространственным данным и дистанционному зондированию Земли."
+  searchable={false}
+>
+  <Breadcrumbs
+    items={[{ title: "Главная", href: "/" }, { title: sections.qa.title }]}
+  />
+  <h1>{sections.qa.title}</h1>
+  <p>
+    <a href="/disclaimer/">
+      Общая информация о материалах, размещенных на этом сайте
+    </a>
+  </p>
+
+  <p>Для быстрого перехода к группе статей выберите тему в списке:</p>
+  <p>
+    <select id="topic-jump" aria-label="Тема">
+      <option value="">Выберите тему…</option>
+      {groups.map((group) => (
+        <optgroup label={group.title}>
+          {group.topics.map((topic) => (
+            <option value={topic.id}>{topic.title}</option>
+          ))}
+        </optgroup>
+      ))}
+    </select>
+  </p>
+
+  <h2>Приглашаем авторов!</h2>
+  <ul>
+    <li>
+      <a href="/help/">Как принять участие в работе GIS-Lab?</a>
+      <a href="https://gis-lab.info/forum/viewtopic.php?t=952">
+        <img
+          src="/images/forumq.gif"
+          alt="Обсудить в форуме"
+          width="14"
+          height="14"
+        />
+      </a>
+    </li>
+    <li>
+      <a href="/qa/authors/">
+        Технические рекомендации к статьям, публикуемым на GIS-Lab
+      </a>
+      <a href="https://gis-lab.info/forum/viewtopic.php?t=937">
+        <img
+          src="/images/forumq.gif"
+          alt="Обсудить в форуме"
+          width="14"
+          height="14"
+        />
+      </a>
+    </li>
+  </ul>
+
+  {groups.map((group) => (
+    <>
+      <h2 id={group.id}>{group.title}</h2>
+      {group.topics.map((topic) => (
+        <>
+          <h3 id={topic.id}>
+            {topic.title}
+            <span class="upa">
+              <a href="#top" />
+            </span>
+          </h3>
+          <ol>
+            {topic.items.map((item) => (
+              <li>
+                <a href={item.href}>{item.title}</a>
+                {item.note && (
+                  <>
+                    {/^[.,;:]/.test(item.note) ? "" : " "}
+                    {item.note}
+                  </>
+                )}
+                {item.forumThread && (
+                  <>
+                    {" "}
+                    <a
+                      href={`https://gis-lab.info/forum/viewtopic.php?t=${item.forumThread}`}
+                    >
+                      <img
+                        src="/images/forumq.gif"
+                        alt="Обсудить в форуме"
+                        width="14"
+                        height="14"
+                      />
+                    </a>
+                  </>
+                )}
+              </li>
+            ))}
+          </ol>
+        </>
+      ))}
+    </>
+  ))}
+
+  <div id="articles_ideas">
+    <p>
+      На этой странице приведены ответы на вопросы, которыми занимались авторы
+      GIS-Lab, если вас интересует что-либо еще, спрашивайте{" "}
+      <a href="https://gis-lab.info/forum">в форуме</a>. Вы также можете
+      <a href="/articles-ideas/">предложить свою тему</a>. Если у вас есть свое
+      решение задачи или интересная практическая статья напишите, мы с
+      удовольствием их разместим с указанием вашего авторства.
+    </p>
+  </div>
+</BaseLayout>
+
+<script>
+  const select = document.getElementById(
+    "topic-jump",
+  ) as HTMLSelectElement | null;
+  select?.addEventListener("change", () => {
+    if (select.value) location.hash = select.value;
+  });
+</script>

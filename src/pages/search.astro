@@ -1,0 +1,40 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  title="Поиск по сайту"
+  description="Поиск по статьям, документации и проектам GIS-Lab."
+  searchable={false}
+  noindex
+>
+  <h1>Поиск по сайту</h1>
+  <link href="/pagefind/pagefind-component-ui.css" rel="stylesheet" />
+  <script
+    is:inline
+    type="module"
+    src="/pagefind/pagefind-component-ui.js"
+  ></script>
+  <div id="search-page">
+    <pagefind-input></pagefind-input>
+    <pagefind-summary></pagefind-summary>
+    <pagefind-results hide-sub-results></pagefind-results>
+  </div>
+  <noscript>
+    <p>Для поиска нужен JavaScript.</p>
+  </noscript>
+  <script is:inline type="module">
+    // Индекс создаётся только при сборке: в `npm run dev` поиска нет
+    if (window.PagefindComponents) {
+      const query = new URLSearchParams(location.search).get("q");
+      if (query) {
+        window.PagefindComponents.getInstanceManager()
+          .getInstance("default")
+          .triggerSearch(query);
+      }
+    } else {
+      document.querySelector("#search-page").textContent =
+        "Поиск работает только в собранном сайте: npm run build, затем npm run preview.";
+    }
+  </script>
+</BaseLayout>

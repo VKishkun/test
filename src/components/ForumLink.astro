@@ -1,0 +1,16 @@
+---
+interface Props {
+  thread: number;
+  top?: boolean;
+}
+
+const { thread, top = false } = Astro.props;
+---
+
+<p class:list={["discuss", { discuss_top: top }]} data-pagefind-ignore>
+  <span>
+    <a href={`https://gis-lab.info/forum/viewtopic.php?t=${thread}`}>
+      Обсудить в форуме
+    </a>
+  </span>
+</p>

@@ -1,0 +1,32 @@
+---
+import { getEntry, render } from "astro:content";
+import ArticleLayout from "@/layouts/ArticleLayout.astro";
+import { sections } from "@/config";
+
+const page = await getEntry("ss", "index");
+if (!page) throw new Error("Нет src/content/ss/index.md");
+const { Content } = await render(page);
+
+const crumbs = [
+  { title: "Главная", href: "/" },
+  { title: sections.projects.title, href: sections.projects.href },
+  { title: sections.ss.title, href: sections.ss.href },
+];
+---
+
+<ArticleLayout {...page.data} crumbs={crumbs}>
+  <div class="satellite-directory">
+    <Content />
+  </div>
+</ArticleLayout>
+
+<style>
+  .satellite-directory > :global(ul) {
+    columns: 3 12rem;
+    column-gap: 2rem;
+  }
+
+  .satellite-directory > :global(ul > li) {
+    break-inside: avoid;
+  }
+</style>

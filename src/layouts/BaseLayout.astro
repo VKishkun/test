@@ -1,0 +1,106 @@
+---
+import "@/styles/global.css";
+import Header from "@/components/Header.astro";
+import Footer from "@/components/Footer.astro";
+import Sidebar from "@/components/Sidebar.astro";
+
+interface Props {
+  title?: string;
+  description?: string;
+  home?: boolean;
+  searchable?: boolean; // попадает ли страница в поиск
+  canonicalPath?: string; // если основная копия страницы — по другому адресу
+  noindex?: boolean;
+}
+
+const {
+  title,
+  description = "Геоинформационные системы (ГИС) и дистанционное зондирование Земли (ДЗЗ): статьи, документация, данные",
+  home = false,
+  searchable = !home,
+  canonicalPath,
+  noindex = false,
+} = Astro.props;
+
+const pageTitle = title
+  ? `GIS-Lab: ${title}`
+  : "GIS-Lab: Геоинформационные системы и Дистанционное зондирование Земли";
+
+const year = new Date().getFullYear();
+// Постоянный адрес страницы для поисковиков; у страницы 404 его нет
+const canonical = Astro.url.pathname.startsWith("/404")
+  ? null
+  : new URL(canonicalPath ?? Astro.url.pathname, Astro.site);
+---
+
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <link rel="icon" href="/favicon.ico" />
+    <title>{pageTitle}</title>
+    {canonical && <link rel="canonical" href={canonical} />}
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <link
+      rel="alternate"
+      type="application/rss+xml"
+      title="GIS-Lab: новые статьи"
+      href="/news.xml"
+    />
+  </head>
+  <body id="top">
+    <div class="page">
+      <div class="top">
+        <div class="l">
+          <div class="r"></div>
+        </div>
+      </div>
+      <div class="box">
+        <div class="lbg">
+          <div class="rbg">
+            <div class="l">
+              <div class="r">
+                <div class="lb">
+                  <div class="rb">
+                    <Header home={home} />
+                    <div class="cont">
+                      <div
+                        class:list={["col1", { main: home }]}
+                        data-pagefind-body={searchable ? "" : undefined}
+                      >
+                        <slot />
+                        <div style="text-align: right" data-pagefind-ignore>
+                          <p class="up">
+                            <a href="#top">Наверх</a>
+                          </p>
+                        </div>
+                      </div>
+                      <Sidebar home={home} />
+                      <div class="stopfloat"></div>
+                    </div>
+                  </div>
+                  <Footer />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="copyright">
+          <div class="l">
+            <div class="r">
+              <p>
+                &copy; GIS-Lab и авторы, 2002-{year}. При использовании
+                материалов сайта, ссылка на GIS-Lab и авторов обязательна.
+                Содержание материалов - ответственность авторов. (
+                <a href="/disclaimer/">подробнее</a>).
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

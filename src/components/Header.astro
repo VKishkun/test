@@ -1,0 +1,111 @@
+---
+interface Props {
+  home: boolean;
+}
+const Logo = Astro.props.home ? "h1" : "div";
+---
+
+<div class="head">
+  <div class="l">
+    <div class="r">
+      <ul>
+        <li class="telegram">
+          <a href="https://t.me/gislab">Telegram</a>
+        </li>
+        <li class="tweet">
+          <a href="https://twitter.com/gislab">Twitter</a>
+        </li>
+        <li class="facebook">
+          <a href="https://www.facebook.com/gislab.info">Facebook</a>
+        </li>
+      </ul>
+      <Logo class="site-logo">
+        <a href="/" aria-label="GIS-Lab">
+          <span class="ox">
+            <span>GIS-LAB</span>
+          </span>
+        </a>
+      </Logo>
+      <form id="search" method="get" action="/search/">
+        <input class="text" type="text" name="q" aria-label="Поиск по сайту" />
+        <input class="button" type="submit" value="" aria-label="Искать" />
+      </form>
+      <p>Географические информационные системы и дистанционное зондирование</p>
+    </div>
+  </div>
+</div>
+
+<div class="tnav" id="tnav">
+  <div class="bg">
+    <ul class="l">
+      <li class="sub">
+        <a href="/qa/">Статьи</a>
+        <ul>
+          <li>
+            <a href="/qa/#gis">ГИС</a>
+          </li>
+          <li>
+            <a href="/qa/#rs">Обработка ДДЗ</a>
+          </li>
+          <li>
+            <div class="hr"></div>
+          </li>
+          <li>
+            <a href="/articles-ideas/">Предложить тему</a>
+          </li>
+        </ul>
+      </li>
+      <li class="sub">
+        <a href="/docs/">Документация</a>
+        <ul>
+          <li>
+            <a href="/docs/">ГИС</a>
+          </li>
+          <li>
+            <a href="/docs/#rs">Обработка ДЗЗ</a>
+          </li>
+          <li>
+            <a href="/journals/">Журналы</a>
+          </li>
+        </ul>
+      </li>
+      <li>
+        <a href="/qa/data/">Геоданные</a>
+      </li>
+      <li class="sub">
+        <a href="/about/">О GIS-Lab</a>
+        <ul>
+          <li>
+            <a href="/about/">О нас</a>
+          </li>
+          <li>
+            <a href="/help/">Участие</a>
+          </li>
+          <li>
+            <a href="/events/">Мероприятия</a>
+          </li>
+          <li>
+            <a href="/projects/">Проекты</a>
+          </li>
+          <li>
+            <a href="/contacts/">Контакты</a>
+          </li>
+          <li>
+            <a href="/buttons/">Геокруг</a>
+          </li>
+        </ul>
+      </li>
+      <li class="sub">
+        <a href="/start/">С чего начать?</a>
+      </li>
+    </ul>
+    <ul class="r">
+      <li>
+        <a href="https://gis-lab.info/forum">Форум</a>
+      </li>
+      <li class="hilite">
+        <a href="/adv/">Реклама</a>
+      </li>
+    </ul>
+  </div>
+</div>

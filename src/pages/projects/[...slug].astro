@@ -1,0 +1,21 @@
+---
+import { getCollection, render } from "astro:content";
+import ArticleLayout from "@/layouts/ArticleLayout.astro";
+
+export async function getStaticPaths() {
+  const projects = await getCollection("projects");
+  return projects.map((entry) => ({
+    params: { slug: entry.id },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+
+const crumbs = [{ title: "Главная", href: "/" }, ...entry.data.crumbs];
+---
+
+<ArticleLayout {...entry.data} crumbs={crumbs}>
+  <Content />
+</ArticleLayout>

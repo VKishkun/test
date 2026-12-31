@@ -1,0 +1,160 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+
+const forum = "https://gis-lab.info/forum";
+
+const latest = [
+  {
+    slug: "isochrone-map-grass-qgis",
+    title:
+      "Базовая оценка транспортной доступности средствами GRASS GIS и QGIS",
+    thread: 22712,
+  },
+  {
+    slug: "aerial_photo_DJI_Phantom_3",
+    title:
+      "Опыт организации бюджетной топографической аэрофотосъемки в условиях полевой экспедиции средствами любительского БПЛА DJI Phantom 3 Advanced",
+    thread: 21446,
+  },
+  {
+    slug: "grass7-landsat8-processing",
+    title:
+      "Обработка и интерпретация данных Landsat 8 (OLI) средствами GRASS GIS 7",
+    thread: 18707,
+  },
+  {
+    slug: "osm-mapping-priority",
+    title: "Приоритет отрисовки в OpenStreetMap",
+    thread: 22353,
+  },
+  {
+    slug: "qgis-sacp-sentinel2a",
+    title:
+      "Опыт классификации космоснимка Sentinel-2a с помощью Semi-Automatic Classification Plugin в QGIS",
+    thread: 21907,
+  },
+  {
+    slug: "minkowski-dimension-qgis",
+    title:
+      "Расчёт фрактальной размерности Минковского для векторных объектов в QGIS",
+    thread: 20341,
+  },
+  {
+    slug: "atcorr-dos",
+    title: "Атмосферная коррекция по методу DOS",
+    thread: 19478,
+  },
+  {
+    slug: "mapinfo-resources",
+    title: "Работа с ресурсами для оптимизации MapInfo",
+    thread: 21916,
+  },
+  {
+    slug: "python-orbital-tracks",
+    title:
+      "Моделирование проекций орбит ИСЗ на поверхность Земли на Python с использованием модели SGP4 и API space-track.org",
+    thread: 21875,
+  },
+  {
+    slug: "dtclassifier_console",
+    title:
+      "Использование консольного DTclassifier для классификации растровых данных и анализа изменений",
+    thread: 21750,
+  },
+  {
+    slug: "sparql_wikidata",
+    title: "SPARQL на примерах Wikidata",
+    thread: 21683,
+  },
+  {
+    slug: "landsat_qgis_scp",
+    title:
+      "Опыт классификации космоснимка Landsat с помощью Semi-Automatic Classification Plugin в QGIS",
+    thread: 20621,
+  },
+  {
+    slug: "lidar_postgis_pdal",
+    title:
+      "Импорт и анализ данных лидарной съемки в PostgreSQL/PostGIS с помощью PDAL",
+    thread: 21684,
+  },
+  {
+    slug: "gdal_spectral_characteristics",
+    title:
+      "Пример использования утилит GDAL для вычисления яркостных характеристик снимков (на примере выявления рубок по зимним данным Landsat)",
+    thread: 21106,
+  },
+  {
+    slug: "nextgiscom",
+    title: "Создание Веб ГИС на nextgis.com",
+    thread: 21713,
+  },
+];
+
+// Страницы архива новостей остались на старом сервере (их нет в репозитории), ссылки не меняем
+const archive = [
+  ["newsarchive2015.html", "2015"],
+  ["newsarchive2014.html", "14"],
+  ["newsarchive2013.html", "13"],
+  ["newsarchive2012.html", "12"],
+  ["newsarchive2011.html", "11"],
+  ["newsarchive2010.html", "10"],
+  ["newsarchive2009.html", "09"],
+  ["newsarchive2008.html", "08"],
+  ["newsarchive2007.html", "07"],
+  ["newsarchive2006.html", "06"],
+  ["newsarchive2005.html", "05"],
+  ["newsarchive2004.html", "04"],
+  ["newsarchive2003.html", "03"],
+  ["newsarchive.html", "02"],
+];
+---
+
+<BaseLayout home>
+  <p style="margin-top: 25px">
+    <i>
+      «<strong>GIS-Lab</strong> — неформальное сообщество специалистов в области
+      ГИС и ДЗЗ, развивающих себя и помогающих осваивать пространственные
+      технологии тем, кому необходима помощь.»
+    </i>
+  </p>
+  <p>
+    <i>
+      Мы руководствуемся правилом: «Не важно как хорошо ты разбираешься в
+      определенной области, всегда есть кто-то, кто знает больше, включая тебя
+      самого — неделей позже.»
+    </i>
+  </p>
+  <p>
+    Для поиска ответа на свой вопрос начните с раздела <a href="/qa/">Статьи</a>
+    , можно также задать его на <a href={forum}>Форуме</a>.
+  </p>
+  <p>
+    Мы будем рады любому <a href="/help/">участию</a> в нашем сообществе!{" "}
+    <a href="mailto:sim@gis-lab.info">Пишите, мы любим письма</a>.
+  </p>
+  <br />
+  <div style="padding: 5px; background-color: #f5f5f5">
+    <h2>Последние материалы</h2>
+    <p class="row">
+      {latest.map((a) => (
+        <>
+          <a href={`/qa/${a.slug}/`}>{a.title}</a>{" "}
+          <a href={`${forum}/viewtopic.php?t=${a.thread}`}>
+            <img src="/images/forumq.gif" alt="обсудить в форуме" />
+          </a>
+          <br />
+        </>
+      ))}
+    </p>
+  </div>
+  <p>
+    Архив новостей:{" "}
+    {archive.map(([href, label], i) => (
+      <>
+        {i > 0 && " : "}
+        <a href={`/${href}`}>{label}</a>
+      </>
+    ))}
+  </p>
+</BaseLayout>

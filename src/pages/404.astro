@@ -1,0 +1,34 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  title="Страница не найдена"
+  description="Запрошенная страница GIS-Lab не найдена. Проверьте адрес или воспользуйтесь поиском."
+  searchable={false}
+  noindex
+>
+  <h1>Страница не найдена!</h1>
+  <p>
+    <b>Возможные причины ошибки:</b>
+  </p>
+  <ul>
+    <li>адрес страницы неправильный (содержит ошибку);</li>
+    <li>такой страницы на этом сервере не существует.</li>
+  </ul>
+  <p>
+    <strong>Вы можете:</strong>
+  </p>
+  <ul>
+    <li>
+      перейти на <a href="/">главную страницу</a> сайта;
+    </li>
+    <li>
+      <a href="javascript:history.back()">вернуться на предыдущую страницу</a>.
+    </li>
+  </ul>
+  <p>
+    Сообщить нам о недоступной странице можно{" "}
+    <a href="mailto:sim@gis-lab.info">по e-mail</a>.
+  </p>
+</BaseLayout>

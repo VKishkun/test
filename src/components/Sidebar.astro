@@ -1,0 +1,62 @@
+---
+import { recentArticles } from "@/lib/recent";
+
+interface Props {
+  home?: boolean;
+}
+
+const { home = false } = Astro.props;
+
+// На главной блока «Что нового» нет
+const news = home ? [] : await recentArticles(4);
+
+const forum = "https://gis-lab.info/forum";
+---
+
+<div class="col2">
+  <div class="block">
+    <a href="/qa/donate/">
+      <img
+        src="/images/gis-lab-donate-sq.png"
+        width="190"
+        height="189"
+        alt="Donate"
+      />
+    </a>
+  </div>
+
+  {!home && (
+    <div>
+      <h3>
+        Что нового{" "}
+        <a href="/news.xml">
+          <img src="/images/rss.png" width="20" height="13" alt="RSS" />
+        </a>
+      </h3>
+      {news.map((item) => (
+        <p>
+          <a href={`/qa/${item.id}/`}>{item.data.title}</a>{" "}
+          {item.data.forumThread && (
+            <a href={`${forum}/viewtopic.php?t=${item.data.forumThread}`}>
+              <img src="/images/forumq.gif" alt="обсудить в форуме" />
+            </a>
+          )}
+        </p>
+      ))}
+    </div>
+  )}
+
+  <div class="block last">
+    <h3>
+      Новое на форуме{" "}
+      <a href={`${forum}/app.php/feed`}>
+        <img src="/images/rss.png" alt="RSS" />
+      </a>
+    </h3>
+    <ul>
+      <li>
+        <a href={forum}>Все темы форума</a>
+      </li>
+    </ul>
+  </div>
+</div>
